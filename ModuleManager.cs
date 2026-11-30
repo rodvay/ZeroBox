@@ -68,6 +68,7 @@ namespace ZeroBox
             SetDemoMod(3, ModuleState.Installed, "v1.2.0", "v1.2.0", 1464118);
             SetDemoMod(4, ModuleState.Installed, "v1.0.3", "v1.0.3", 107520);
             SetDemoMod(5, ModuleState.NotInstalled, "", "v1.0.3", 0);
+            SetDemoMod(6, ModuleState.Installed, "v1.0.0", "v1.0.0", 141312);
         }
 
         private void SetDemoMod(int idx, ModuleState st, string instVer, string latVer, long bytes)

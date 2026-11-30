@@ -120,6 +120,17 @@ namespace ZeroBox
                 ApproxSize = "~86 KB", FallbackTag = "v1.0.3"
             });
 
+            list.Add(new ToolModule
+            {
+                Id = "iplens", Name = "IPLens", RepoName = "IPLens", ExeName = "IPLens.exe",
+                IsZipArchive = false, Accent = Color.FromArgb(56, 168, 235), IconKind = "lens",
+                CatEn = "IP Forensics", CatTr = "IP Adli Analiz", CatZh = "IP 深度体检",
+                DescEn = "Zero-key IP purity, BGP/RPKI, Shodan, 14 DNSBLs, CN2 trace & SOCKS5 probe.",
+                DescTr = "Anahtarsız IP saflık, BGP/RPKI, Shodan, 14 DNSBL, rota & SOCKS5 testi.",
+                DescZh = "免 Key IP 纯净度、BGP/RPKI、Shodan、14 黑名单、CN2 路由与 SOCKS5 直测。",
+                ApproxSize = "~138 KB", FallbackTag = "v1.0.0"
+            });
+
             return list;
         }
     }

@@ -79,7 +79,7 @@ namespace ZeroBox
 
     internal sealed class MainForm : Form
     {
-        private const string AppVersion = "1.0.1";
+        private const string AppVersion = "1.0.2";
         private const string SelfReleaseUrl = "https://github.com/rodvay/ZeroBox/releases/latest";
 
         private readonly LaunchConfig _launch;
@@ -182,8 +182,8 @@ namespace ZeroBox
 
             if (setClientSize)
             {
-                int cw = Math.Min(S(960), maxW - 16);
-                int ch = Math.Min(S(640), maxH - 36);
+                int cw = Math.Min(S(980), maxW - 16);
+                int ch = Math.Min(S(740), maxH - 36);
                 ClientSize = new Size(Math.Max(minW - 16, cw), Math.Max(minH - 36, ch));
             }
         }
@@ -351,7 +351,7 @@ namespace ZeroBox
         {
             base.OnKeyDown(e);
             if (e.KeyCode == Keys.F5) { StartCheckAllUpdates(); e.Handled = true; }
-            else if (e.Control && e.KeyCode >= Keys.D1 && e.KeyCode <= Keys.D6)
+            else if (e.Control && e.KeyCode >= Keys.D1 && e.KeyCode <= Keys.D9)
             {
                 int idx = (int)(e.KeyCode - Keys.D1);
                 if (idx >= 0 && idx < _mgr.Modules.Count)
@@ -440,9 +440,10 @@ namespace ZeroBox
                 return;
             }
             _checkingUpdates = true;
-            ShowToast(Loc.T(_lang, "Checking GitHub Releases for all 6 modules...",
-                "6 modül için GitHub sürümleri denetleniyor...",
-                "正在并发向 GitHub Releases 查询 6 个模块的最新版本..."), UiTheme.Cyan);
+            int totalMods = _mgr.Modules.Count;
+            ShowToast(Loc.T(_lang, Loc.F("Checking GitHub Releases for all {0} modules...", totalMods),
+                Loc.F("{0} modül için GitHub sürümleri denetleniyor...", totalMods),
+                Loc.F("正在并发向 GitHub Releases 查询 {0} 个模块的最新版本...", totalMods)), UiTheme.Cyan);
 
             bool useMirror = _cfg.UseMirror;
             ThreadPool.QueueUserWorkItem(delegate
@@ -507,14 +508,14 @@ namespace ZeroBox
                             "无法连接 GitHub，可尝试开启工具栏中的「加速镜像」开关。"), UiTheme.Amber);
                     else if (updCnt > 0)
                         ShowToast(Loc.T(_lang,
-                            Loc.F("Checked {0}/6 modules · {1} update(s) ready.", okCnt, updCnt),
-                            Loc.F("{0}/6 modül denetlendi · {1} güncelleme hazır.", okCnt, updCnt),
-                            Loc.F("已检测 {0}/6 个模块 · 发现 {1} 个可用更新。", okCnt, updCnt)), UiTheme.Amber);
+                            Loc.F("Checked {0}/{1} modules · {2} update(s) ready.", okCnt, total, updCnt),
+                            Loc.F("{0}/{1} modül denetlendi · {2} güncelleme hazır.", okCnt, total, updCnt),
+                            Loc.F("已检测 {0}/{1} 个模块 · 发现 {2} 个可用更新。", okCnt, total, updCnt)), UiTheme.Amber);
                     else
                         ShowToast(Loc.T(_lang,
-                            Loc.F("Checked {0}/6 modules · Everything is up to date.", okCnt),
-                            Loc.F("{0}/6 modül denetlendi · Tümü güncel.", okCnt),
-                            Loc.F("已检测 {0}/6 个模块 · 全部为最新版本。", okCnt)), UiTheme.Emerald);
+                            Loc.F("Checked {0}/{1} modules · Everything is up to date.", okCnt, total),
+                            Loc.F("{0}/{1} modül denetlendi · Tümü güncel.", okCnt, total),
+                            Loc.F("已检测 {0}/{1} 个模块 · 全部为最新版本。", okCnt, total)), UiTheme.Emerald);
                 });
             });
         }
@@ -883,7 +884,7 @@ namespace ZeroBox
                 else
                 {
                     int cols = 2;
-                    int rows = 3;
+                    int rows = Math.Max(3, (visible.Count + cols - 1) / cols);
                     int cardW = (gridW - gapX * (cols - 1)) / cols;
                     int cardH = (gridH - gapY * (rows - 1)) / rows;
 
@@ -1159,6 +1160,15 @@ namespace ZeroBox
                     g.DrawEllipse(p, cx - r1, cy - r1, r1 * 2, r1 * 2);
                     g.DrawEllipse(p, cx - r2, cy - r2, r2 * 2, r2 * 2);
                     g.FillEllipse(b, cx - 2f, cy - 2f, 4f, 4f);
+                }
+                else if (kind == "lens")
+                {
+                    float rL = rc.Width * 0.24f;
+                    float lx = cx - rc.Width * 0.05f;
+                    float ly = cy - rc.Height * 0.05f;
+                    g.DrawEllipse(p, lx - rL, ly - rL, rL * 2, rL * 2);
+                    g.DrawLine(p, lx + rL * 0.72f, ly + rL * 0.72f, cx + rc.Width * 0.30f, cy + rc.Height * 0.30f);
+                    g.FillEllipse(b, lx - 2f, ly - 2f, 4f, 4f);
                 }
                 else // lumi
                 {

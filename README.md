@@ -37,6 +37,7 @@ Instead of downloading and manually updating 6 separate utilities, drop a single
 | **CorePulse** | Hardware | `~230 KB` | Live CPU/GPU/RAM sensors, custom PWM fan curves & 32-bit Gaming HUD | [rodvay/CorePulse](https://github.com/rodvay/CorePulse) |
 | **PortWatch** | Network | `~105 KB` | Live TCP/UDP port killer (30+ dev/proxy tags), `0px` Mini Speed HUD & reversible firewall | [rodvay/PortWatch](https://github.com/rodvay/PortWatch) |
 | **LumiBar** | Display | `~86 KB` | Hardware DDC/CI multi-monitor brightness & contrast, Warm Night Tint & Smart Idle sleep | [rodvay/LumiBar](https://github.com/rodvay/LumiBar) |
+| **IPLens** | IP Forensics | `~138 KB` | Zero-key 6-DB IP purity, BGP/RPKI, Shodan, 14 DNSBLs, CN2 trace & native SOCKS5 proxy probe | [rodvay/IPLens](https://github.com/rodvay/IPLens) |
 
 ## Key Features
 

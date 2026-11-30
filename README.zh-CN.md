@@ -37,6 +37,7 @@
 | **CorePulse** | 硬件监控 | `~230 KB` | CPU/GPU/内存实时传感器、PWM 风扇曲线与 32-bit 游戏顶栏 HUD | [rodvay/CorePulse](https://github.com/rodvay/CorePulse) |
 | **PortWatch** | 网络工具 | `~105 KB` | 实时 TCP/UDP 端口查杀（30+ 开发/代理标签）、顶栏网速与可逆防火墙 | [rodvay/PortWatch](https://github.com/rodvay/PortWatch) |
 | **LumiBar** | 显示电源 | `~86 KB` | DDC/CI 多显示器硬件亮度/对比度、护眼暖色温、防休眠与智能空闲关机 | [rodvay/LumiBar](https://github.com/rodvay/LumiBar) |
+| **IPLens** | IP 体检 | `~138 KB` | 免 Key 6 库纯净度、BGP/RPKI、Shodan 端口漏洞、14 黑名单、CN2 路由与 SOCKS5 代理直测 | [rodvay/IPLens](https://github.com/rodvay/IPLens) |
 
 ## 核心特性
 

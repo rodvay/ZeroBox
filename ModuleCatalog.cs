@@ -125,10 +125,21 @@ namespace ZeroBox
                 Id = "iplens", Name = "IPLens", RepoName = "IPLens", ExeName = "IPLens.exe",
                 IsZipArchive = false, Accent = Color.FromArgb(56, 168, 235), IconKind = "lens",
                 CatEn = "IP Forensics", CatTr = "IP Adli Analiz", CatZh = "IP 深度体检",
-                DescEn = "Zero-key IP purity, BGP/RPKI, Shodan, 14 DNSBLs, CN2 trace & SOCKS5 probe.",
-                DescTr = "Anahtarsız IP saflık, BGP/RPKI, Shodan, 14 DNSBL, rota & SOCKS5 testi.",
-                DescZh = "免 Key IP 纯净度、BGP/RPKI、Shodan、14 黑名单、CN2 路由与 SOCKS5 直测。",
-                ApproxSize = "~138 KB", FallbackTag = "v1.0.0"
+                DescEn = "Dual-stack IANA Genesis, 8-DB purity, BGP/RPKI, Shodan, 14 DNSBLs & SOCKS5 probe.",
+                DescTr = "Çift yığın IANA kökeni, 8 veritabanı saflık, BGP/RPKI, 14 DNSBL & SOCKS5 testi.",
+                DescZh = "免 Key 双栈 IANA 出厂溯源、8 库纯净度、BGP/RPKI、14 黑名单与 SOCKS5 直测。",
+                ApproxSize = "~177 KB", FallbackTag = "v1.1.0"
+            });
+
+            list.Add(new ToolModule
+            {
+                Id = "dropbeam", Name = "DropBeam", RepoName = "DropBeam", ExeName = "DropBeam.exe",
+                IsZipArchive = false, Accent = Color.FromArgb(52, 211, 153), IconKind = "beam",
+                CatEn = "LAN AirDrop", CatTr = "QR Dosya & Pano", CatZh = "局域网空投",
+                DescEn = "Zero-install QR LAN file/folder transfer (8 MB slice auto-resume) & live clipboard.",
+                DescTr = "Telefona kurulumsuz QR ile yüksek hızlı dosya/klasör aktarımı ve canlı pano köprüsü.",
+                DescZh = "手机免装 App 扫码局域网空投（超大文件分片断点续传 / 文件夹流式 ZIP / 实时剪贴板）。",
+                ApproxSize = "~230 KB", FallbackTag = "v1.0.0"
             });
 
             return list;

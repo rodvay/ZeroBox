@@ -79,7 +79,7 @@ namespace ZeroBox
 
     internal sealed class MainForm : Form
     {
-        private const string AppVersion = "1.0.2";
+        private const string AppVersion = "1.0.3";
         private const string SelfReleaseUrl = "https://github.com/rodvay/ZeroBox/releases/latest";
 
         private readonly LaunchConfig _launch;
@@ -1169,6 +1169,20 @@ namespace ZeroBox
                     g.DrawEllipse(p, lx - rL, ly - rL, rL * 2, rL * 2);
                     g.DrawLine(p, lx + rL * 0.72f, ly + rL * 0.72f, cx + rc.Width * 0.30f, cy + rc.Height * 0.30f);
                     g.FillEllipse(b, lx - 2f, ly - 2f, 4f, 4f);
+                }
+                else if (kind == "beam")
+                {
+                    float rB = rc.Width * 0.30f;
+                    PointF[] bolt = new PointF[]
+                    {
+                        new PointF(cx + rB * 0.18f, cy - rB),
+                        new PointF(cx - rB * 0.62f, cy + rB * 0.08f),
+                        new PointF(cx - rB * 0.04f, cy + rB * 0.08f),
+                        new PointF(cx - rB * 0.18f, cy + rB),
+                        new PointF(cx + rB * 0.62f, cy - rB * 0.08f),
+                        new PointF(cx + rB * 0.04f, cy - rB * 0.08f)
+                    };
+                    g.FillPolygon(b, bolt);
                 }
                 else // lumi
                 {

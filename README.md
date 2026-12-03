@@ -38,6 +38,7 @@ Instead of downloading and manually updating 6 separate utilities, drop a single
 | **PortWatch** | Network | `~105 KB` | Live TCP/UDP port killer (30+ dev/proxy tags), `0px` Mini Speed HUD & reversible firewall | [rodvay/PortWatch](https://github.com/rodvay/PortWatch) |
 | **LumiBar** | Display | `~86 KB` | Hardware DDC/CI multi-monitor brightness & contrast, Warm Night Tint & Smart Idle sleep | [rodvay/LumiBar](https://github.com/rodvay/LumiBar) |
 | **IPLens** | IP Forensics | `~177 KB` | Dual-stack IPv4/v6 IANA Genesis, 8-DB purity, BGP/RPKI, RDAP/WHOIS, live banners, 14 DNSBLs & SOCKS5 probe | [rodvay/IPLens](https://github.com/rodvay/IPLens) |
+| **DropBeam** | LAN AirDrop | `~230 KB` | Zero-install QR LAN file/folder transfer (`8 MB` slice auto-resume, streaming folder ZIP) & live clipboard | [rodvay/DropBeam](https://github.com/rodvay/DropBeam) |
 
 ## Key Features
 

@@ -38,6 +38,7 @@
 | **PortWatch** | 网络工具 | `~105 KB` | 实时 TCP/UDP 端口查杀（30+ 开发/代理标签）、顶栏网速与可逆防火墙 | [rodvay/PortWatch](https://github.com/rodvay/PortWatch) |
 | **LumiBar** | 显示电源 | `~86 KB` | DDC/CI 多显示器硬件亮度/对比度、护眼暖色温、防休眠与智能空闲关机 | [rodvay/LumiBar](https://github.com/rodvay/LumiBar) |
 | **IPLens** | IP 体检 | `~177 KB` | 双栈 IPv4/v6 IANA 出厂溯源、8 库纯净度、BGP/RPKI、RDAP/WHOIS、实时指纹、14 黑名单与 SOCKS5 直测 | [rodvay/IPLens](https://github.com/rodvay/IPLens) |
+| **DropBeam** | 局域网空投 | `~230 KB` | 手机免装 App 扫码局域网空投（8 MB 分片断点续传、文件夹流式 ZIP、实时剪贴板与截图互传） | [rodvay/DropBeam](https://github.com/rodvay/DropBeam) |
 
 ## 核心特性
 

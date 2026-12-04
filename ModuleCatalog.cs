@@ -135,11 +135,11 @@ namespace ZeroBox
             {
                 Id = "dropbeam", Name = "DropBeam", RepoName = "DropBeam", ExeName = "DropBeam.exe",
                 IsZipArchive = false, Accent = Color.FromArgb(52, 211, 153), IconKind = "beam",
-                CatEn = "LAN AirDrop", CatTr = "QR Dosya & Pano", CatZh = "局域网空投",
-                DescEn = "Zero-install QR LAN file/folder transfer (8 MB slice auto-resume) & live clipboard.",
-                DescTr = "Telefona kurulumsuz QR ile yüksek hızlı dosya/klasör aktarımı ve canlı pano köprüsü.",
-                DescZh = "手机免装 App 扫码局域网空投（超大文件分片断点续传 / 文件夹流式 ZIP / 实时剪贴板）。",
-                ApproxSize = "~230 KB", FallbackTag = "v1.0.0"
+                CatEn = "LAN AirDrop", CatTr = "QR & LocalSend", CatZh = "局域网空投",
+                DescEn = "Zero-install QR + native LocalSend v2.1 + Public IPv6 direct file/folder & clipboard.",
+                DescTr = "Kurulumsuz QR + yerleşik LocalSend v2.1 + Genel IPv6 doğrudan dosya/klasör & canlı pano.",
+                DescZh = "免装扫码 + 原生双向 LocalSend v2.1 + 公网 IPv6 双栈直连大文件/文件夹与实时剪贴板。",
+                ApproxSize = "~275 KB", FallbackTag = "v1.1.0"
             });
 
             return list;
